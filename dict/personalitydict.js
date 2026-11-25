@@ -761,6 +761,12 @@ const personalityJson = {
 		"back" : "aura_b_mint",
 		"front" : ""
 	},
+	"Snowfield": {
+		"each": "aura_s_snowfield",
+		"transparencyFix": true,
+		"back": "back",
+		"front": "front"
+	},
 	"Snow-White": {
 		"each": "aura_s_snowwhite",
 		"back": "back",

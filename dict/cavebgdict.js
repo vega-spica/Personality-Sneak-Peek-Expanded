@@ -11,6 +11,12 @@ const cavebgJson = {
     "Aftea (Special)": {
         "res": "aftea/aftea_bg_02/aftea_bg_02"
     },
+    "Altus": {
+        "res": "altus/altus_bg_01/altus_bg_01"
+    },
+    "Altus (Special)": {
+        "res": "altus/altus_bg_02/altus_bg_02"
+    },
     "Apocalyptic Kingdom [FLASHING]": {
         "res": "kingdomoftheend/kingdomoftheend_bg_01/kingdomoftheend_bg_01"
     },

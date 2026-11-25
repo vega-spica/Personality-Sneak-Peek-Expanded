@@ -14,11 +14,11 @@ const cavefloorJson = {
     "Aftea (Special)": {
         "res": "aftea/aftea_floor_02/aftea_floor_02"
     },
-    "Astor": {
-        "res": "astor/astor_floor_01/astor_floor_01"
+    "Altus": {
+        "res": "altus/altus_floor_01/altus_floor_01"
     },
-    "Astor (Special)": {
-        "res": "astor/astor_floor_02/astor_floor_02"
+    "Altus (Special)": {
+        "res": "altus/altus_floor_02/altus_floor_02"
     },
     "Apocalyptic Kingdom": {
         "res": "kingdomoftheend/kingdomoftheend_floor_01/kingdomoftheend_floor_01"
@@ -40,6 +40,12 @@ const cavefloorJson = {
     },
     "Arca's Execution Hall": {
         "res": "executor/executor_floor_01/executor_floor_01"
+    },
+    "Astor": {
+        "res": "astor/astor_floor_01/astor_floor_01"
+    },
+    "Astor (Special)": {
+        "res": "astor/astor_floor_02/astor_floor_02"
     },
     "Bademus": {
         "res": "bademus/bademus_floor_01/bademus_floor_01"
