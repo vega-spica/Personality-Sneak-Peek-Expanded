@@ -386,6 +386,11 @@ const personalityJson = {
 		"back" : "aura_s_greedy",
 		"front" : "aura_s_greedy"
 	},
+	"Golden": {
+		"each": "aura_a_goldenshimmer",
+		"back": "back",
+		"front": "front"
+	},
 	"Graceful": {
 		"each": "aura_s_blessing",
 		"back": "back",
