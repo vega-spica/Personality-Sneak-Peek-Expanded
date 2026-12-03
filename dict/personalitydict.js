@@ -1118,6 +1118,46 @@ const personalityJson = {
         "back": "back",
         "front": ""
     },
+    "[DV3] Crimson Lotus (Blue)": {
+        "each": "aura_b_scarletlotus_blue",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Crimson Lotus (Centura)": {
+        "each": "aura_s_centura",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Crimson Lotus (Flamber)": {
+        "each": "aura_s_flamber",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Crimson Lotus (Green)": {
+        "each": "aura_b_scarletlotus_green",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Crimson Lotus (Pink)": {
+        "each": "aura_b_scarletlotus_pink",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Crimson Lotus (Plumos)": {
+        "each": "aura_s_plumos",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Crimson Lotus (Purple)": {
+        "each": "aura_b_scarletlotus_purple",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Crimson Lotus (Red)": {
+        "each": "aura_b_scarletlotus_red",
+        "back": "back",
+        "front": "front"
+    },
     "[DV3] Cuteness": {
         "each": "aura_b_cute",
         "back": "back",
@@ -1155,6 +1195,11 @@ const personalityJson = {
     },
     "[DV3] Enchanting Absolute": {
         "each": "aura_ss_malcartis",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Enchanting Crimson Lotus": {
+        "each": "aura_ss_centura",
         "back": "back",
         "front": "front"
     },
@@ -1275,6 +1320,11 @@ const personalityJson = {
     },
     "[DV3] Luminous Abyssal": {
         "each": "aura_ss_non",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Luminous Crimson Lotus": {
+        "each": "aura_ss_plumos",
         "back": "back",
         "front": "front"
     },
@@ -1458,6 +1508,11 @@ const personalityJson = {
         "back": "back",
         "front": "front"
     },
+    "[DV3] Radiant Crimson Lotus": {
+        "each": "aura_ss_flamber",
+        "back": "back",
+        "front": "front"
+    },
     "[DV3] Radiant Heir": {
         "each": "aura_a_successor",
         "back": "back",
@@ -1545,6 +1600,31 @@ const personalityJson = {
     },
     "[DV3] Shining Abyssal (Red)": {
         "each": "aura_a_abyssal_red",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Shining Crimson Lotus (Blue)": {
+        "each": "aura_a_scarletlotus_blue",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Shining Crimson Lotus (Green)": {
+        "each": "aura_a_scarletlotus_green",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Shining Crimson Lotus (Pink)": {
+        "each": "aura_a_scarletlotus_pink",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Shining Crimson Lotus (Purple)": {
+        "each": "aura_a_scarletlotus_purple",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Shining Crimson Lotus (Red)": {
+        "each": "aura_a_scarletlotus_red",
         "back": "back",
         "front": "front"
     },

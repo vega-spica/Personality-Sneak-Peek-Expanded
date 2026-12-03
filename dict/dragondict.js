@@ -30447,6 +30447,10 @@ const speciesJson = {
                 "color": "g"
               }
             }
+          },
+          "13": {
+            "formDisplay": "DV3",
+            "series": "dv3"
           }
         }
       },
@@ -30462,6 +30466,10 @@ const speciesJson = {
                 "color": "g"
               }
             }
+          },
+          "13": {
+            "formDisplay": "DV3",
+            "series": "dv3"
           }
         }
       },
@@ -30488,6 +30496,10 @@ const speciesJson = {
                 "color": "y"
               }
             }
+          },
+          "13": {
+            "formDisplay": "DV3",
+            "series": "dv3"
           }
         }
       }
