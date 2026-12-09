@@ -10762,6 +10762,17 @@ const speciesJson = {
               }
             }
           },
+          "04": {
+            "formDisplay": "Rescue Team",
+            "genders": {
+              "f": {
+                "color": "b"
+              },
+              "m": {
+                "color": "b"
+              }
+            }
+          },
           "undead": {
             "formDisplay": "Undead",
             "genders": {
