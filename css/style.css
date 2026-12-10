@@ -253,6 +253,11 @@ so you want to embiggen something in the canvas? well, you've come to the wrong 
   height: 1400px;
 }
 
+#background-image.zone {
+  transform: translate(-50%, -264px);
+  height: 1200px;
+}
+
 #floor-image {
   z-index: -3;
   position: absolute;

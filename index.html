@@ -1567,8 +1567,14 @@
             const backgroundCanvasElem = document.getElementById("Background");
             const backgroundImageElem = document.getElementById("background-image");
 
-            // get background url parts
-            bgSelection = getCaveDecoRes(cavebgJson[cavebg.value].res);
+        // get background data
+        const backgroundData = cavebgJson[cavebg.value];
+
+        // get background url parts
+        bgSelection = getCaveDecoRes(backgroundData.res);
+
+        // check if background is borrowed from an exploration zone
+        const isZone = backgroundData.zone ?? false;
 
             // dispose of old renderers
             if (canvases.background) {
@@ -1620,6 +1626,9 @@
                 // doesn't exist, use png
                 backgroundCanvasElem.style.display = "none";
                 backgroundImageElem.style.display = "inline-block";
+
+                // adjust positioning based on if background is a zone
+                backgroundImageElem.classList.toggle("zone", isZone);
 
                 backgroundImageElem.src = res.pngUrl;
             }

@@ -30,7 +30,8 @@ const cavebgJson = {
         "res": "aftea/aftea_bg_02"
     },
     "Altar of Darkness": {
-        "res": "altar_of_darkness/altar_of_darkness_bg_01"
+        "res": "altar_of_darkness/altar_of_darkness_bg_01",
+        zone: true
     },
     "Altus": {
         "res": "altus/altus_bg_01"
@@ -123,7 +124,8 @@ const cavebgJson = {
         "res": "fated/fated_bg_01"
     },
     "Crystal Mine": {
-        "res": "crystal_of_dreamy/crystal_of_dreamy_bg_01"
+        "res": "crystal_of_dreamy/crystal_of_dreamy_bg_01",
+        zone: true
     },
     "Cyberros Sky Point": {
         "res": "citytop/citytop_bg_01"
@@ -171,7 +173,8 @@ const cavebgJson = {
         "res": "firewall/firewall_bg_02"
     },
     "Forest of Hope": {
-        "res": "forest_of_hope/forest_of_hope_bg_01"
+        "res": "forest_of_hope/forest_of_hope_bg_01",
+        zone: true
     },
     "Frostina": {
         "res": "frostina/frostina_bg_01"
@@ -258,7 +261,8 @@ const cavebgJson = {
         "res": "moon_surface/moon_surface_bg_01"
     },
     "Mountain of Fire": {
-        "res": "mountain_of_fire/mountain_of_fire_bg_01"
+        "res": "mountain_of_fire/mountain_of_fire_bg_01",
+        zone: true
     },
     "Njord": {
         "res": "njord/njord_bg_01"
@@ -279,7 +283,8 @@ const cavebgJson = {
         "res": "pusom/pusom_bg_02"
     },
     "Rainbow Garden": {
-        "res": "rainbow_garden/rainbow_garden_bg_01"
+        "res": "rainbow_garden/rainbow_garden_bg_01",
+        zone: true
     },
     "Ranky": {
         "res": "ranky/ranky_bg_01"
@@ -324,7 +329,8 @@ const cavebgJson = {
         "res": "mine/mine_bg_01"
     },
     "Sky Temple": {
-        "res": "sky_temple/sky_temple_bg_01"
+        "res": "sky_temple/sky_temple_bg_01",
+        zone: true
     },
     "Sunken Wrecked Ship": {
         "res": "sunkenship/sunkenship_bg_01"
@@ -348,13 +354,15 @@ const cavebgJson = {
         "res": "apathtohope/apathtohope_bg_01"
     },
     "Thorn Tree Forest": {
-        "res": "thorn_tree_forest/thorn_tree_forest_bg_01"
+        "res": "thorn_tree_forest/thorn_tree_forest_bg_01",
+        zone: true
     },
     "Thousand Nights' Village": {
         "res": "1000days/1000days_bg_01"
     },
     "Tomb of Ancient Dragons (Unused)": {
-        "res": "tomb_of_ancient_dragon/tomb_of_ancient_dragon_bg_01"
+        "res": "tomb_of_ancient_dragon/tomb_of_ancient_dragon_bg_01",
+        zone: true
     },
     "Touhou Continent": {
         "res": "prismtouhou/prismtouhou_bg_01"
@@ -363,7 +371,8 @@ const cavebgJson = {
         "res": "prismtoyark/prismtoyark_bg_01"
     },
     "Underground Castle": {
-        "res": "underground_castle/underground_castle_bg_01"
+        "res": "underground_castle/underground_castle_bg_01",
+        zone: true
     },
     "Utriel": {
         "res": "utriel/utriel_bg_01"
@@ -378,12 +387,14 @@ const cavebgJson = {
         "res": "vaska/vaska_bg_02"
     },
     "Wind Temple": {
-        "res": "wind_temple/wind_temple_bg_01"
+        "res": "wind_temple/wind_temple_bg_01",
+        zone: true
     },
     "World of Dreams": {
         "res": "dreamworld/dreamworld_bg_01"
     },
     "Wrecked Ship": {
-        "res": "wrecked_ship/wrecked_ship_bg_01"
+        "res": "wrecked_ship/wrecked_ship_bg_01",
+        zone: true
     },
 }
