@@ -50482,6 +50482,35 @@ const speciesJson = {
       }
     }
   },
+  "noel": {
+    "speciesDisplay": "Noel",
+    "stage": {
+      "hatch": {
+        "forms": {
+          "01": {
+            "formDisplay": "DV3",
+            "series": "dv3"
+          }
+        }
+      },
+      "hatchling": {
+        "forms": {
+          "01": {
+            "formDisplay": "DV3",
+            "series": "dv3"
+          }
+        }
+      },
+      "adult": {
+        "forms": {
+          "01": {
+            "formDisplay": "DV3",
+            "series": "dv3"
+          }
+        }
+      }
+    }
+  },
   "non": {
     "speciesDisplay": "Non",
     "stage": {
