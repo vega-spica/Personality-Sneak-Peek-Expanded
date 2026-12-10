@@ -488,6 +488,7 @@
         function setbrightness(brightnessValue) {
             brightness = brightnessValue;
             document.getElementById("Background").style.filter = `brightness(${brightnessValue})`;
+            document.getElementById("background-image").style.filter = `brightness(${brightnessValue})`;
         }
 
         //do not be fooled by the mention of "canvas" in this function; this specifically applies chroma filters to a static png image.
@@ -1552,62 +1553,172 @@
             }
         }
 
-        //well, you wanted backgrounds, so...
-        function updateBackgroundUrl() {
-           //get background url parts
-            bgSelection = cavebgJson[cavebg.value].res;
+        //helper function to clean up the dictionary because it getting was a little wild
+        function getCaveDecoRes(res) {
+            if (res === "none") return "none";
 
+            const resourceName = res.split("/").pop();
+
+            return `${res}/${resourceName}`;
+        }
+
+        //well, you wanted backgrounds, so...
+        async function updateBackgroundUrl() {
+            const backgroundCanvasElem = document.getElementById("Background");
+            const backgroundImageElem = document.getElementById("background-image");
+
+            // get background url parts
+            bgSelection = getCaveDecoRes(cavebgJson[cavebg.value].res);
+
+            // dispose of old renderers
             if (canvases.background) {
                 canvases.background.dispose();
+                canvases.background = null;
             }
 
-            //construct url
-            var bgurl = "https://vega-spica.github.io/Personality-Sneak-Peek-Expanded/res/spine/cavedeco/" + bgSelection;
             //yes, the "none" option is just an invisible aura...
                 //don't question it.
             if (bgSelection === "none") {
-                canvases.background = new spine.SpineCanvas(document.getElementById("Background"), {
-                    app: new SpineObject("https://vega-spica.github.io/Personality-Sneak-Peek-Expanded/res/spine/aura/aura_back/aura_back", "")
+                backgroundImageElem.style.display = "none";
+                backgroundCanvasElem.style.display = "inline-block";
+
+                canvases.background = new spine.SpineCanvas(backgroundCanvasElem, {
+                    app: new SpineObject(
+                        spineBaseUrl + "aura/aura_back/aura_back",
+                        ""
+                    )
                 });
+
+                return;
             }
-            else {
-                canvases.background = new spine.SpineCanvas(document.getElementById("Background"), {
-                    app: new SpineObject(bgurl, bgState, false, {
+
+            // construct res url
+            const path = spineBaseUrl + "cavedeco/";
+
+            const res = {
+                spineUrl: path + bgSelection,
+                spineCheckUrl: path + bgSelection + ".skel",
+                pngUrl: path + bgSelection + ".png"
+            };
+
+            // check if spine res exists
+            const spineExists = await resExists(res.spineCheckUrl);
+
+            if (spineExists) {
+                // if it exists
+                backgroundImageElem.style.display = "none";
+                backgroundCanvasElem.style.display = "inline-block";
+
+                canvases.background = new spine.SpineCanvas(backgroundCanvasElem, {
+                    app: new SpineObject(res.spineUrl, bgState, false, {
                         offsetY: 0,
-                        scale: 1.20
+                        scale: 1.25
                     })
                 });
+
+            } else {
+                // doesn't exist, use png
+                backgroundCanvasElem.style.display = "none";
+                backgroundImageElem.style.display = "inline-block";
+
+                backgroundImageElem.src = res.pngUrl;
             }
         }
 
-        function updateFloorUrl() {
-            //get background url parts
-            floorSelection = cavefloorJson[cavefloor.value].res;
+        // in-game dragon position range; uses dragon_position_y in json list
+        const dragonPositionMin = 0;
+        const dragonPositionMax = 93; //Shockwave Slate
 
+        // equivalent website position range in px
+        const dragonOffsetMin = 0;
+        const dragonOffsetMax = 114;
+
+        // anything between or above position range will be approximated based on magical math
+        function getDragonPositionOffset(value = 0) {
+            return dragonOffsetMin +
+                (value - dragonPositionMin) /
+                (dragonPositionMax - dragonPositionMin) *
+                (dragonOffsetMax - dragonOffsetMin);
+        }
+
+        // the floor here is "Floor". who would have guessed?
+        async function updateFloorUrl() {
+            const floorCanvasElem = document.getElementById("Floor");
+            const floorImageElem = document.getElementById("floor-image");
+
+            // get floor data
+            const floorData = cavefloorJson[cavefloor.value];
+
+            // get floor url parts
+            floorSelection = getCaveDecoRes(floorData.res);
+
+            // get in-game dragon position
+            const dragonPositionY = floorData.dragon_position_y ?? 0;
+
+            // convert to px and apply position
+            const dragonOffset = getDragonPositionOffset(dragonPositionY);
+
+            document.documentElement.style.setProperty(
+                "--dragon-position-y",
+                `${dragonOffset}px`
+            );
+
+            // dispose of old renderers
             if (canvases.floor) {
                 canvases.floor.dispose();
+                canvases.floor = null;
             }
 
-            //construct url
-            var floorurl = "https://vega-spica.github.io/Personality-Sneak-Peek-Expanded/res/spine/cavedeco/" + floorSelection;
             // invisible aura is best aura.
             if (floorSelection === "none") {
-                canvases.floor = new spine.SpineCanvas(document.getElementById("Floor"), {
-                    app: new SpineObject("https://vega-spica.github.io/Personality-Sneak-Peek-Expanded/res/spine/aura/aura_back/aura_back", "")
+                floorImageElem.style.display = "none";
+                floorCanvasElem.style.display = "inline-block";
+
+                canvases.floor = new spine.SpineCanvas(floorCanvasElem, {
+                    app: new SpineObject(
+                        spineBaseUrl + "aura/aura_back/aura_back",
+                        ""
+                    )
                 });
+
+                return;
             }
-            else {
-                canvases.floor = new spine.SpineCanvas(document.getElementById("Floor"), {
-                    app: new SpineObject(floorurl, floorState, false, {
+
+            // construct res url
+            const path = spineBaseUrl + "cavedeco/";
+
+            const res = {
+                spineUrl: path + floorSelection,
+                spineCheckUrl: path + floorSelection + ".skel",
+                pngUrl: path + floorSelection + ".png"
+            };
+
+            // check if spine res exists
+            const spineExists = await resExists(res.spineCheckUrl);
+
+            if (spineExists) {
+                // if it exists
+                floorImageElem.style.display = "none";
+                floorCanvasElem.style.display = "inline-block";
+
+                canvases.floor = new spine.SpineCanvas(floorCanvasElem, {
+                    app: new SpineObject(res.spineUrl, floorState, false, {
                         offsetY: 0,
-                        scale: 1.20
+                        scale: 1.25
                     })
                 });
+
+            } else {
+                // doesn't exist, use png
+                floorCanvasElem.style.display = "none";
+                floorImageElem.style.display = "inline-block";
+
+                floorImageElem.src = res.pngUrl;
             }
         }
             
         function updateHaloUrl() {
-                //not really a url, but animation state needs updating, so...         
+                //not really a url constructer, but animation state needs updating, so...         
                     canvases.halo = new spine.SpineCanvas(document.getElementById("Halo"), {
                         app: new SpineObject("https://vega-spica.github.io/Personality-Sneak-Peek-Expanded/res/spine/license_growth_010/license_growth_010", haloState)
                     });
@@ -1792,6 +1903,8 @@
                         <canvas id="Floor" class="spineCanvas floorCanvas"></canvas>                
                     </div>
                     <img id="dragon-image" alt="Static dragon preview">
+                    <img id="background-image" alt="">
+                    <img id="floor-image" alt="">
                 </div>
                 
                 <!--initial blank back aura canvas is loaded on page open-->

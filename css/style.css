@@ -13,6 +13,10 @@
   font-weight: 800;
 }
 
+:root {
+    --dragon-position-y: 0px;
+}
+
 * { box-sizing: border-box; }
 
 html, body {
@@ -102,6 +106,7 @@ h2#dnaTitle {
     text-align: center;
 }
 
+/* can you believe that some schools are teaching kids to misspell "colour"?!? */
 a {
   color: skyblue;
 }
@@ -154,8 +159,8 @@ a:hover {
 }
 
 /* 
-touch this and the entire site will implode.
-  seriously, just don't touch it.
+touch this and the entire site will implode!
+  it's not as fun as it sounds.
 */
 .page.fit-ready {
     visibility: visible;
@@ -205,7 +210,8 @@ so you want to embiggen something in the canvas? well, you've come to the wrong 
 .partnerbackCanvas,
 .partnerfrontCanvas,
 .auraFrontCanvas {
-  transform: translate(0px, -17px);
+  transform: translate(0px, calc(-2px - var(--dragon-position-y))
+    );
 }
 
 .backgroundCanvas {
@@ -235,8 +241,24 @@ so you want to embiggen something in the canvas? well, you've come to the wrong 
   z-index: 0;
   position: absolute;
   left: 50%;
-  top: 52.5%;
-  transform: translate(-50%, -25%);
+  transform: translate(-50%, calc(338px - var(--dragon-position-y))
+    );
+}
+
+#background-image {
+  z-index: -4;
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, -364px);
+  height: 1400px;
+}
+
+#floor-image {
+  z-index: -3;
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, -62px);
+  width: 118%;
 }
 
 /* increasing the size of this grid-item will extend the edges of the canvas, but it won't make anything inside any bigger. */
@@ -764,6 +786,7 @@ you might end up with a UI for ants. there's only so much real estate on the pag
     transform: scale(1);
 }
 
+/* genes! not of the denim variety, mind you.*/
 .dna-overlay {
     position: fixed;
     inset: 0;

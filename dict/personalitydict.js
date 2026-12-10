@@ -1,3 +1,5 @@
+// if a personality's opacity looks odd, set transparencyFix to "true" for the entry and compare
+// it's a bandage fix, but if it looks closer to the in-game render then it's better than nothing.
 const personalityJson = {
 	"[None]" : {
 		"back" : "",
