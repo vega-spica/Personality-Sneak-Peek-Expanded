@@ -106,7 +106,7 @@ const cavefloorJson = {
     "Bademus (Special)": {
         "res": "bademus/bademus_floor_02"
     },
-    "Balanced of the universe": {
+    "Balance of the Universe": {
         "res": "equilibrial/equilibrial_floor_01"
     },
     "Bar": {
