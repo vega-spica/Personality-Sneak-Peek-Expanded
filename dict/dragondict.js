@@ -50488,24 +50488,147 @@ const speciesJson = {
       "hatch": {
         "forms": {
           "01": {
+            "formDisplay": "Harmony",
+            "genders": {
+              "f": {
+                "color": "w"
+              },
+              "m": {
+                "color": "w"
+              }
+            }
+          },
+          "02": {
+            "formDisplay": "Holy Night",
+            "genders": {
+              "f": {
+                "color": "pb"
+              },
+              "m": {
+                "color": "pb"
+              }
+            }
+          },
+          "03": {
+            "formDisplay": "Christmas",
+            "genders": {
+              "f": {
+                "color": "g"
+              },
+              "m": {
+                "color": "g"
+              }
+            }
+          },
+          "13": {
             "formDisplay": "DV3",
             "series": "dv3"
+          },
+          "undead": {
+            "formDisplay": "Undead",
+            "genders": {
+              "n": {
+                "undeadres": "dragon_w_hatch_w"
+              }
+            }
           }
         }
       },
       "hatchling": {
         "forms": {
           "01": {
+            "formDisplay": "Harmony",
+            "genders": {
+              "f": {
+                "color": "w"
+              },
+              "m": {
+                "color": "w"
+              }
+            }
+          },
+          "02": {
+            "formDisplay": "Holy Night",
+            "genders": {
+              "f": {
+                "color": "pb"
+              },
+              "m": {
+                "color": "pb"
+              }
+            }
+          },
+          "03": {
+            "formDisplay": "Christmas",
+            "genders": {
+              "f": {
+                "color": "g"
+              },
+              "m": {
+                "color": "g"
+              }
+            }
+          },
+          "13": {
             "formDisplay": "DV3",
             "series": "dv3"
+          },
+          "undead": {
+            "formDisplay": "Undead",
+            "genders": {
+              "n": {
+                "undeadres": "dragon_w_hatchling_w"
+              }
+            }
           }
         }
       },
       "adult": {
         "forms": {
           "01": {
+            "formDisplay": "Harmony",
+            "genders": {
+              "f": {
+                "color": "w"
+              },
+              "m": {
+                "color": "w"
+              }
+            }
+          },
+          "02": {
+            "formDisplay": "Holy Night",
+            "genders": {
+              "f": {
+                "color": "pb"
+              },
+              "m": {
+                "color": "pb"
+              }
+            }
+          },
+          "03": {
+            "formDisplay": "Christmas",
+            "genders": {
+              "f": {
+                "color": "g"
+              },
+              "m": {
+                "color": "g"
+              }
+            }
+          },
+          "13": {
             "formDisplay": "DV3",
             "series": "dv3"
+          },
+          "undead": {
+            "formDisplay": "Undead",
+            "genders": {
+              "n": {
+                "undeadres": "dragon_w_adult_w"
+              }
+            }
           }
         }
       }
@@ -77428,7 +77551,7 @@ const speciesJson = {
             }
           },
           "03": {
-            "formDisplay": "Star Tree",
+            "formDisplay": "Christmas Tree",
             "genders": {
               "f": {
                 "color": "g"
@@ -77477,7 +77600,7 @@ const speciesJson = {
             }
           },
           "03": {
-            "formDisplay": "Star Tree",
+            "formDisplay": "Christmas Tree",
             "genders": {
               "f": {
                 "color": "g"

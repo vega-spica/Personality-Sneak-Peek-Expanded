@@ -5,6 +5,18 @@ const personalityJson = {
 		"back" : "",
 		"front" : ""
 	},
+	"[miraculous]": {
+		"each": "aura_s_prayer_miraculous",
+		"transparencyFix": true,
+		"back": "back_a",
+		"front": "front_a"
+	},
+	"[prayer]": {
+		"each": "aura_s_prayer_miraculous",
+		"transparencyFix": true,
+		"back": "back_b",
+		"front": "front_b"
+	},
 	"1000-Day Light's": {
 		"each": "aura_s_1000days",
 		"back": "back",
