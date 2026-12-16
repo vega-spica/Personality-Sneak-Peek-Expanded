@@ -5,18 +5,6 @@ const personalityJson = {
 		"back" : "",
 		"front" : ""
 	},
-	"[miraculous]": {
-		"each": "aura_s_prayer_miraculous",
-		"transparencyFix": true,
-		"back": "back_a",
-		"front": "front_a"
-	},
-	"[prayer]": {
-		"each": "aura_s_prayer_miraculous",
-		"transparencyFix": true,
-		"back": "back_b",
-		"front": "front_b"
-	},
 	"1000-Day Light's": {
 		"each": "aura_s_1000days",
 		"back": "back",
@@ -563,6 +551,12 @@ const personalityJson = {
 		"back" : "aura_a_blacknavy",
 		"front" : "a3_blue"
 	},
+	"Miraculous": {
+		"each": "aura_s_prayer_miraculous",
+		"transparencyFix": true,
+		"back": "back_a",
+		"front": "front_a"
+	},
 	"Mischievous" : {
 		"each" : "aura_s_stardust",
 		"back" : "back_a",
@@ -641,6 +635,12 @@ const personalityJson = {
 		"each": "aura_s_melodious",
 		"back": "back",
 		"front": "front"
+	},
+	"Prayer": {
+		"each": "aura_s_prayer_miraculous",
+		"transparencyFix": true,
+		"back": "back_b",
+		"front": "front_b"
 	},
 	"Precious Memory": {
 		"each": "aura_s_cherishedmemory",
