@@ -10727,6 +10727,22 @@ const speciesJson = {
   "brrry": {
     "speciesDisplay": "Brrry",
     "stage": {
+      "hatch": {
+        "forms": {
+          "13": {
+            "formDisplay": "DV3",
+            "series": "dv3"
+          }
+        }
+      },
+      "hatchling": {
+        "forms": {
+          "13": {
+            "formDisplay": "DV3",
+            "series": "dv3"
+          }
+        }
+      },
       "adult": {
         "forms": {
           "01": {
@@ -10772,6 +10788,10 @@ const speciesJson = {
                 "color": "b"
               }
             }
+          },
+          "13": {
+            "formDisplay": "DV3",
+            "series": "dv3"
           },
           "undead": {
             "formDisplay": "Undead",
@@ -26658,6 +26678,11 @@ const speciesJson = {
           "13": {
             "formDisplay": "DV3",
             "series": "dv3"
+          },
+          "14": {
+            "formDisplay": "DV3 (Extreme Cold)",
+            "series": "dv3",
+            "seriesindex": "10"
           },
           "undead01": {
             "formDisplay": "Undead",
