@@ -295,6 +295,12 @@ const cavebgJson = {
     "Red Horse Dragon (Special)": {
         "res": "redhorse/redhorse_bg_02"
     },
+    "Red Sheep Dragon": {
+        "res": "redsheepdragon/redsheepdragon_bg_01"
+    },
+    "Red Sheep Dragon (Special)": {
+        "res": "redsheepdragon/redsheepdragon_bg_02"
+    },
     "Sand Planet": {
         "res": "planetofsandstar/planetofsandstar_bg_01"
     },

@@ -375,6 +375,12 @@ const cavefloorJson = {
     "Red Horse Dragon (Special)": {
         "res": "redhorse/redhorse_floor_02"
     },
+    "Red Sheep Dragon": {
+        "res": "redsheepdragon/redsheepdragon_floor_01"
+    },
+    "Red Sheep Dragon (Special)": {
+        "res": "redsheepdragon/redsheepdragon_floor_02"
+    },
     "Resort": {
         "res": "resort/resort_floor_01"
     },

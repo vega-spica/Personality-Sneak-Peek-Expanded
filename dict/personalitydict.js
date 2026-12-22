@@ -1102,7 +1102,7 @@ const personalityJson = {
         "back": "back",
         "front": "front"
     },
-    "[DV3] Brilliant Primordial (Lightning Dragon) [FLASHING]": {
+    "[DV3] Brilliant Primordial [FLASHING]": {
         "each": "aura_ss_lightning",
         "back": "back",
         "front": "front"
@@ -1192,7 +1192,7 @@ const personalityJson = {
         "back": "back",
         "front": "front"
     },
-    "[DV3] Dazzling Primordial (Deva)": {
+    "[DV3] Dazzling Primordial": {
         "each": "aura_ss_deva",
         "back": "back",
         "front": "front"
@@ -1582,7 +1582,7 @@ const personalityJson = {
         "back": "back",
         "front": "front"
     },
-    "[DV3] Resplendent Primordial (Florea)": {
+    "[DV3] Resplendent Primordial": {
         "each": "aura_ss_florea",
         "back": "back",
         "front": "front"
