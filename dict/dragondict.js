@@ -17194,6 +17194,10 @@ const speciesJson = {
               }
             }
           },
+          "13": {
+            "formDisplay": "DV3",
+            "series": "dv3"
+          },
           "undead": {
             "formDisplay": "Undead",
             "genders": {
@@ -17228,6 +17232,10 @@ const speciesJson = {
               }
             }
           },
+          "13": {
+            "formDisplay": "DV3",
+            "series": "dv3"
+          },
           "undead": {
             "formDisplay": "Undead",
             "genders": {
@@ -17261,6 +17269,10 @@ const speciesJson = {
                 "color": "w"
               }
             }
+          },
+          "13": {
+            "formDisplay": "DV3",
+            "series": "dv3"
           },
           "undead": {
             "formDisplay": "Undead",
@@ -24044,6 +24056,35 @@ const speciesJson = {
                 "color": "bk"
               }
             }
+          }
+        }
+      }
+    }
+  },
+  "fatalgazedeathlock": {
+    "speciesDisplay": "Fatal Gaze Deathlock",
+    "stage": {
+      "hatch": {
+        "forms": {
+          "01": {
+            "formDisplay": "DV3",
+            "series": "dv3"
+          }
+        }
+      },
+      "hatchling": {
+        "forms": {
+          "01": {
+            "formDisplay": "DV3",
+            "series": "dv3"
+          }
+        }
+      },
+      "adult": {
+        "forms": {
+          "01": {
+            "formDisplay": "DV3",
+            "series": "dv3"
           }
         }
       }
@@ -58634,6 +58675,19 @@ const speciesJson = {
                 "undeadres": "sixleg_n_adult_w"
               }
             }
+          }
+        }
+      }
+    }
+  },
+  "redsheepdragon": {
+    "speciesDisplay": "Red Sheep Dragon",
+    "stage": {
+      "adult": {
+        "forms": {
+          "01": {
+            "formDisplay": "DV3",
+            "series": "dv3"
           }
         }
       }
