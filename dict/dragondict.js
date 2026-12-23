@@ -58730,7 +58730,7 @@ const speciesJson = {
             }
           },
           "02": {
-            "formDisplay": "P_Destiny's Knot",
+            "formDisplay": "P_Knot of Bonds",
             "genders": {
               "f": {
                 "color": "r"
@@ -58741,7 +58741,7 @@ const speciesJson = {
             }
           },
           "03": {
-            "formDisplay": "P_Fortune's Knot",
+            "formDisplay": "P_Knot of Wealth",
             "genders": {
               "f": {
                 "color": "y"
@@ -58752,7 +58752,7 @@ const speciesJson = {
             }
           },
           "04": {
-            "formDisplay": "P_Spirit's Knot",
+            "formDisplay": "P_Knot of Souls",
             "genders": {
               "f": {
                 "color": "pb"
@@ -58763,7 +58763,7 @@ const speciesJson = {
             }
           },
           "05": {
-            "formDisplay": "Destiny's Knot",
+            "formDisplay": "Knot of Bonds",
             "genders": {
               "f": {
                 "color": "r"
@@ -58774,7 +58774,7 @@ const speciesJson = {
             }
           },
           "06": {
-            "formDisplay": "Fortune's Knot",
+            "formDisplay": "Knot of Wealth",
             "genders": {
               "f": {
                 "color": "y"
@@ -58785,7 +58785,7 @@ const speciesJson = {
             }
           },
           "07": {
-            "formDisplay": "Spirit's Knot",
+            "formDisplay": "Knot of Souls",
             "genders": {
               "f": {
                 "color": "pb"
@@ -58796,7 +58796,7 @@ const speciesJson = {
             }
           },
           "08": {
-            "formDisplay": "P_Immortal's Knot",
+            "formDisplay": "P_Knot of Immortals",
             "genders": {
               "f": {
                 "color": "bg"
@@ -58830,7 +58830,7 @@ const speciesJson = {
             }
           },
           "02": {
-            "formDisplay": "P_Destiny's Knot",
+            "formDisplay": "P_Knot of Bonds",
             "genders": {
               "f": {
                 "color": "r"
@@ -58841,7 +58841,7 @@ const speciesJson = {
             }
           },
           "03": {
-            "formDisplay": "P_Fortune's Knot",
+            "formDisplay": "P_Knot of Wealth",
             "genders": {
               "f": {
                 "color": "y"
@@ -58852,7 +58852,7 @@ const speciesJson = {
             }
           },
           "04": {
-            "formDisplay": "P_Spirit's Knot",
+            "formDisplay": "P_Knot of Souls",
             "genders": {
               "f": {
                 "color": "pb"
@@ -58863,7 +58863,7 @@ const speciesJson = {
             }
           },
           "05": {
-            "formDisplay": "Destiny's Knot",
+            "formDisplay": "Knot of Bonds",
             "genders": {
               "f": {
                 "color": "r"
@@ -58874,7 +58874,7 @@ const speciesJson = {
             }
           },
           "06": {
-            "formDisplay": "Fortune's Knot",
+            "formDisplay": "Knot of Wealth",
             "genders": {
               "f": {
                 "color": "y"
@@ -58885,7 +58885,7 @@ const speciesJson = {
             }
           },
           "07": {
-            "formDisplay": "Spirit's Knot",
+            "formDisplay": "Knot of Souls",
             "genders": {
               "f": {
                 "color": "pb"
@@ -58896,7 +58896,7 @@ const speciesJson = {
             }
           },
           "08": {
-            "formDisplay": "P_Immortal's Knot",
+            "formDisplay": "P_Knot of Immortals",
             "genders": {
               "f": {
                 "color": "bg"
@@ -58930,7 +58930,7 @@ const speciesJson = {
             }
           },
           "02": {
-            "formDisplay": "P_Destiny's Knot",
+            "formDisplay": "P_Knot of Bonds",
             "genders": {
               "f": {
                 "color": "r"
@@ -58941,7 +58941,7 @@ const speciesJson = {
             }
           },
           "03": {
-            "formDisplay": "P_Fortune's Knot",
+            "formDisplay": "P_Knot of Wealth",
             "genders": {
               "f": {
                 "color": "y"
@@ -58952,7 +58952,7 @@ const speciesJson = {
             }
           },
           "04": {
-            "formDisplay": "P_Spirit's Knot",
+            "formDisplay": "P_Knot of Souls",
             "genders": {
               "f": {
                 "color": "pb"
@@ -58963,7 +58963,7 @@ const speciesJson = {
             }
           },
           "05": {
-            "formDisplay": "Destiny's Knot",
+            "formDisplay": "Knot of Bonds",
             "genders": {
               "f": {
                 "color": "r"
@@ -58974,7 +58974,7 @@ const speciesJson = {
             }
           },
           "06": {
-            "formDisplay": "Fortune's Knot",
+            "formDisplay": "Knot of Wealth",
             "genders": {
               "f": {
                 "color": "y"
@@ -58985,7 +58985,7 @@ const speciesJson = {
             }
           },
           "07": {
-            "formDisplay": "Spirit's Knot",
+            "formDisplay": "Knot of Souls",
             "genders": {
               "f": {
                 "color": "pb"
@@ -58996,7 +58996,7 @@ const speciesJson = {
             }
           },
           "08": {
-            "formDisplay": "P_Immortal's Knot",
+            "formDisplay": "P_Knot of Immortals",
             "genders": {
               "f": {
                 "color": "bg"
