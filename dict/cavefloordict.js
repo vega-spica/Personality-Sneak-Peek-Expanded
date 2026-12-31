@@ -397,7 +397,7 @@ const cavefloorJson = {
         "res": "shafir/shafir_floor_02"
     },
     "Shark Dragon": {
-        "res": "sharkgon/sharkgon_floor_01"
+        "res": "sharkgon/sharkgon_floor_01",
     },
     "Shockwave": {
         "res": "shockwave/shockwave_floor_01",
