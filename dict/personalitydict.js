@@ -1,5 +1,5 @@
-// if a personality's opacity looks odd, set transparencyFix to "true" for the entry and compare
-// it's a bandage fix, but if it looks closer to the in-game render then it's better than nothing.
+// if a personality's opacity looks odd, set transparencyFix to "true" for the entry and compare.
+// it's a bandage fix for now, but if it looks closer to the in-game render then it's better than nothing.
 const personalityJson = {
 	"[None]" : {
 		"back" : "",
@@ -1217,6 +1217,11 @@ const personalityJson = {
         "back": "back",
         "front": "front"
     },
+    "[DV3] Enchanting Holy Night": {
+        "each": "aura_ss_angeljr",
+        "back": "back",
+        "front": "front"
+    },
     "[DV3] Enchanting Observer": {
         "each": "aura_ss_manus",
         "back": "back",
@@ -1309,6 +1314,46 @@ const personalityJson = {
     },
     "[DV3] Heir": {
         "each": "aura_b_successor",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Holy Night (Angel Jr)": {
+        "each": "aura_s_angeljr",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Holy Night (Blue)": {
+        "each": "aura_b_holynight_blue",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Holy Night (God Jr)": {
+        "each": "aura_s_goddragonjr",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Holy Night (Green)": {
+        "each": "aura_b_holynight_green",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Holy Night (Noel)": {
+        "each": "aura_s_noel",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Holy Night (Pink)": {
+        "each": "aura_b_holynight_pink",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Holy Night (Purple)": {
+        "each": "aura_b_holynight_purple",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Holy Night (Red)": {
+        "each": "aura_b_holynight_red",
         "back": "back",
         "front": "front"
     },
@@ -1532,6 +1577,11 @@ const personalityJson = {
         "back": "back",
         "front": "front"
     },
+    "[DV3] Radiant Holy Night": {
+        "each": "aura_ss_noel",
+        "back": "back",
+        "front": "front"
+    },
     "[DV3] Radiant LIV Aura": {
         "each": "aura_s_liv",
         "back": "back",
@@ -1574,6 +1624,11 @@ const personalityJson = {
     },
     "[DV3] Resplendent Absolute": {
         "each": "aura_ss_crevasse",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Resplendent Holy Night": {
+        "each": "aura_ss_goddragonjr",
         "back": "back",
         "front": "front"
     },
@@ -1639,6 +1694,31 @@ const personalityJson = {
     },
     "[DV3] Shining Crimson Lotus (Red)": {
         "each": "aura_a_scarletlotus_red",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Shining Holy Night (Blue)": {
+        "each": "aura_a_holynight_blue",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Shining Holy Night (Green)": {
+        "each": "aura_a_holynight_green",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Shining Holy Night (Pink)": {
+        "each": "aura_a_holynight_pink",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Shining Holy Night (Purple)": {
+        "each": "aura_a_holynight_purple",
+        "back": "back",
+        "front": "front"
+    },
+    "[DV3] Shining Holy Night (Red)": {
+        "each": "aura_a_holynight_red",
         "back": "back",
         "front": "front"
     },
