@@ -49,6 +49,7 @@ const personalityJson = {
 	},
 	"Amicable": {
 		"each": "aura_s_affectionate",
+		"transparencyFix": true,
 		"back": "back",
 		"front": "front"
 	},
