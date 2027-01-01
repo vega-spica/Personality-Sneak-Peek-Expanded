@@ -806,7 +806,7 @@ you might end up with a UI for ants. there's only so much real estate on the pag
 
 .dna-popup {
     position: relative;
-    padding-top: 10px;
+    padding-top: 68px;
     height: 506px;
     color: #dfc690;
     background: #664A3E;
@@ -846,6 +846,21 @@ you might end up with a UI for ants. there's only so much real estate on the pag
     display: flex;
     align-items: center;
     gap: 6px;
+}
+
+.dna-title-bar {
+    margin: 8px 110px 12px;
+    padding: 6px 16px;
+    background: #301c15;
+    border: 2px solid #120906;
+    border-radius: 21px;
+    box-shadow: inset 0 0 0 2px #41251c;
+}
+
+#dnaTitle {
+    margin: 0;
+    line-height: 1.1;
+    color: #d9c6a1;
 }
 
 .help-overlay.open,
