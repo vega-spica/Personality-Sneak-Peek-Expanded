@@ -537,11 +537,42 @@
             source.src = img.dataset.originalSrc;
         }
 
+        // checking for partner usage before chroma application
+            // the lag when applying chroma to every DNA icon is... noticeable
+        function isPartnerSeries() {
+            const formData =
+                speciesJson[speciesName]
+                    .stage[stage]
+                    .forms[form.value];
+
+            // i'm lazy, so everything else is secretly from Dvill Collection. for the purposes of chromas, anyways.
+            return (formData.series || "dvc") === "partner";
+        }
+
         function setchromaState(value) {
             chromaState = value;
 
             if (canvases.dragon)
                 canvases.dragon.renderer.setChroma(chromaState);
+
+            // yes, i gave in and added chromas for partner dragons.
+                // why? because there were no good shades of green.
+            if (canvases.partnerfront)
+                canvases.partnerfront.renderer.setChroma(chromaState);
+
+            if (canvases.partnerback)
+                canvases.partnerback.renderer.setChroma(chromaState);
+
+            // apply (laggy) chroma to DNA icons when viewing partner dragons
+            if (isPartnerSeries()) {
+                document.querySelectorAll(
+                    ".partner-selector-icon, .partner-selected-icon"
+                ).forEach(icon => {
+                    if (icon.dataset.originalSrc) {
+                        applyChromaToImage(icon, chromaState);
+                    }
+                });
+            }
 
             applyChromaToImage(
                 document.getElementById("dragon-image"),
@@ -849,6 +880,17 @@
             const series = form.series || "dvc";
             const isPartner = series === "partner";
             const isSleeping = isPartner && form.formDisplay === "Sleeping";
+
+            // apply current chroma to partner DNA icons if switching in from another series
+            if (isPartner) {
+                document.querySelectorAll(
+                    ".partner-selector-icon, .partner-selected-icon"
+                ).forEach(icon => {
+                    if (icon.dataset.originalSrc) {
+                        applyChromaToImage(icon, chromaState);
+                    }
+                });
+            }
 
             // otherwise, determine valid "extra" animations by game series
             let hasHolding = true;
@@ -1268,6 +1310,8 @@
                             app: canvases.partnerFrontApp
                         }
                     );
+
+                    canvases.partnerfront.renderer.setChroma(chromaState);
                 }
 
                 canvases.partnerBackApp = new SpineObject(
@@ -1287,6 +1331,8 @@
                         app: canvases.partnerBackApp
                     }
                 );
+
+                canvases.partnerback.renderer.setChroma(chromaState);
 
             } else {
 
@@ -1311,6 +1357,8 @@
                         app: canvases.partnerFrontApp
                     }
                 );
+
+                canvases.partnerfront.renderer.setChroma(chromaState);
             }
 
             return;
@@ -2280,6 +2328,20 @@
                         searchBox.parentElement.appendChild(selectedIcon);
                     }
 
+                    function updatePartnerIcon(icon, value) {
+                        const iconUrl = getIcon(value);
+
+                        if (!iconUrl) {
+                            console.warn("Missing partner icon:", value);
+                            return;
+                        }
+
+                        icon.dataset.originalSrc = iconUrl;
+                        icon.src = iconUrl;
+
+                        applyChromaToImage(icon, chromaState);
+                    }
+
                     function populate() {
                         dropdown.innerHTML = ""; // wipe existing options
 
@@ -2293,7 +2355,7 @@
                                 div.classList.add("partner-selector-option");
 
                                 let icon = document.createElement("img");
-                                icon.src = getIcon(option.value);
+                                updatePartnerIcon(icon, option.value);
                                 icon.alt = "";
                                 icon.className = "partner-selector-icon";
 
@@ -2319,7 +2381,7 @@
                                 select.value = value;
 
                                 if (selectedIcon) {
-                                    selectedIcon.src = getIcon(value);
+                                    updatePartnerIcon(selectedIcon, value);
                                     selectedIcon.style.display = "block";
                                 }
 
@@ -2348,7 +2410,7 @@
                                 searchBox.value = (blankNone && text === "[None]") ? "" : text;
 
                                 if (selectedIcon) {
-                                    selectedIcon.src = getIcon(option.value);
+                                    updatePartnerIcon(selectedIcon, option.value);
                                     selectedIcon.style.display =
                                         (blankNone && text === "[None]") ? "none" : "block";
                                 }
